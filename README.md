@@ -12,9 +12,11 @@ All repos live under `~/code/<category>/<repo-name>/`.
 |------|-------------|------------|
 | [awp](https://github.com/marcoloco23/awp) | Agent Workspace Protocol — coordination infrastructure for the agent economy | `ai-ml/awp` |
 | [clawd](https://github.com/marcoloco23/clawd) | Personal AWP agent workspace — Jarvis | `ai-ml/clawd` |
+| claw-code | Claude Code rewrite / parity project (no remote) | `ai-ml/claw-code` |
 | [f1-analysis](https://github.com/marcoloco23/f1-analysis) | F1 race points prediction from practice telemetry using XGBoost | `ai-ml/f1-analysis` |
 | [lumina](https://github.com/marcoloco23/lumina) | AI-powered knowledge graph platform built from human-AI conversations | `ai-ml/lumina` |
 | [metahuman](https://github.com/marcoloco23/metahuman) | Digital human pipeline for text generation, TTS, and facial animation | `ai-ml/metahuman` |
+| openclaude | Claude Code fork with OpenAI-compatible / multi-LLM provider shim (no remote) | `ai-ml/openclaude` |
 | [poker-ai](https://github.com/marcoloco23/poker-ai) | Superhuman 6-player no-limit poker AI based on Pluribus (CFR + real-time search) | `ai-ml/poker-ai` |
 | [super-team](https://github.com/marcoloco23/super-team) | Basketball analytics framework | `ai-ml/super-team` |
 | [superai](https://github.com/marcoloco23/superai) | Predicts superconducting critical temperature using graph neural networks | `ai-ml/superai` |
@@ -27,9 +29,11 @@ All repos live under `~/code/<category>/<repo-name>/`.
 |------|-------------|------------|
 | [parallax](https://github.com/marcoloco23/parallax) | AI-powered Polymarket trading system | `trading/parallax` |
 | [cross-market-state-fusion](https://github.com/marcoloco23/cross-market-state-fusion) | RL agent fusing Binance futures into Polymarket predictions (MLX on Apple Silicon) | `trading/cross-market-state-fusion` |
+| [stochastic](https://github.com/marcoloco23/stochastic) | Statistical arbitrage on Polymarket crypto binary markets (6-model stack) | `trading/stochastic` |
 | [eywa-v2](https://github.com/marcoloco23/eywa-v2) | Quantitative stock research and Numerai tournament prediction system | `trading/eywa-v2` |
 | [decentralizer](https://github.com/marcoloco23/decentralizer) | Multi-chain blockchain intelligence platform with GNN + LLM | `trading/decentralizer` |
 | [yachttrackingbot](https://github.com/marcoloco23/yachttrackingbot) | Yacht tracking and alerting bot | `trading/yachttrackingbot` |
+| money | Base-chain degen trading bot (local only) | `trading/money` |
 | [eywa](https://github.com/marcoloco23/eywa) | ML financial modeling library for global stock prediction and Numerai signals | *GitHub only* |
 | [numerai](https://github.com/marcoloco23/numerai) | Numerai tournament prediction pipeline | *GitHub only* |
 | [finance-dashboard](https://github.com/marcoloco23/finance-dashboard) | Personal finance dashboard with Streamlit | *GitHub only* |
@@ -44,15 +48,21 @@ All repos live under `~/code/<category>/<repo-name>/`.
 | [unification](https://github.com/marcoloco23/unification) | Unified theory: quantum-geometric duality between QM and GR | `physics/unification` |
 | [rk4-klein-gordon-solver](https://github.com/marcoloco23/rk4-klein-gordon-solver) | RK4 solver for 1+1D Klein-Gordon equation in Python | `physics/rk4-klein-gordon-solver` |
 | [dimtensor](https://github.com/marcoloco23/dimtensor) | Unit-aware tensors for physics and scientific machine learning | `physics/dimtensor` |
+| lean-ai | Lean 4 formalization workspace (Erdős problems, FormalConjectures) | `physics/lean-ai` |
 | [gravity](https://github.com/marcoloco23/gravity) | Research paper on emergent gravity from quantum entanglement | *GitHub only* |
 
 ## Tools / Infrastructure — `~/code/tools/`
 
 | Repo | Description | Local Path |
 |------|-------------|------------|
+| [earthdeck](https://github.com/marcoloco23/earthdeck) | MCP + dashboard for Earth observation and planetary indicators | `tools/earthdeck` |
+| [huddle-mcp](https://github.com/marcoloco23/huddle-mcp) | MCP that batches agent questions into calendar briefings | `tools/huddle-mcp` |
+| [knuspr-mcp](https://github.com/marcoloco23/knuspr-mcp) | MCP for Knuspr.de grocery search, lists, and cart | `tools/knuspr-mcp` |
+| audioscout-mcp | MCP for AudioScout.io mix library and tracklists (no remote) | `tools/audioscout-mcp` |
 | [claude-workflow](https://github.com/marcoloco23/claude-workflow) | Reusable framework for continuous AI-assisted development with Claude Code | `tools/claude-workflow` |
 | [latex-research-toolkit](https://github.com/marcoloco23/latex-research-toolkit) | Streamlined LaTeX research workflow with automated compilation | `tools/latex-research-toolkit` |
 | [x-poster](https://github.com/marcoloco23/x-poster) | CLI tool for drafting, queuing, and posting to X/Twitter | `tools/x-poster` |
+| mac-monitor | Tiny zero-dependency macOS system monitor (local only) | `tools/mac-monitor` |
 | [fullstack-template](https://github.com/marcoloco23/fullstack-template) | Reusable full-stack application template | *GitHub only* |
 | [ableton-mcp](https://github.com/marcoloco23/ableton-mcp) | MCP server for AI-controlled Ableton Live music production | *GitHub only* |
 
@@ -77,6 +87,8 @@ All repos live under `~/code/<category>/<repo-name>/`.
 
 | Repo | Description | Local Path |
 |------|-------------|------------|
+| [inventions](https://github.com/marcoloco23/inventions) | Field journal of small inventions — one idea a day | `research/inventions` |
+| [riemann-hypothesis](https://github.com/marcoloco23/riemann-hypothesis) | Structured workspace for an autonomous RH proof/disproof attempt | `research/riemann-hypothesis` |
 | [research-paper-001](https://github.com/marcoloco23/research-paper-001) | LaTeX research paper toolkit with automated compilation | `research/research-paper-001` |
 
 ## Personal / Business — `~/code/personal/`
@@ -95,19 +107,12 @@ External repos cloned for reference. Not owned by marcoloco23.
 | Repo | Source | Local Path |
 |------|--------|------------|
 | ableton-mcp | ahujasid/ableton-mcp | `reference/ableton-mcp` |
-| ai-scientist | SakanaAI/AI-Scientist | `reference/ai-scientist` |
-| cryovision | Jainam213/cryovision | `reference/cryovision` |
-| deepseek-v3 | deepseek-ai/DeepSeek-V3 | `reference/deepseek-v3` |
-| dexter | virattt/dexter | `reference/dexter` |
-| eliza | ai16z/eliza | `reference/eliza` |
-| gpt-engineer | AntonOsika/gpt-engineer | `reference/gpt-engineer` |
-| make-real | tldraw/make-real | `reference/make-real` |
-| mistral-src | mistralai/mistral-src | `reference/mistral-src` |
-| ml-engineering-production | deeplearning-ai | `reference/ml-engineering-production` |
-| multi-gpt | rumpfmax/Multi-GPT | `reference/multi-gpt` |
+| claude-code | anthropics/claude-code | `reference/claude-code` |
+| rekordbox-mcp | davehenke/rekordbox-mcp | `reference/rekordbox-mcp` |
 | quantum-martinshkreli | martinshkreli/quantum | `reference/quantum-martinshkreli` |
-| tinygrad | tinygrad/tinygrad | `reference/tinygrad` |
 | trading-agents | TauricResearch/TradingAgents | `reference/trading-agents` |
+
+Zipped archives (not expanded): `reference/archived/` — ai-scientist, cryovision, dexter.
 
 ## Forks (GitHub only)
 
@@ -119,7 +124,7 @@ External repos cloned for reference. Not owned by marcoloco23.
 
 ## Archive — `~/code/archive/`
 
-Inactive or orphan repos (no GitHub remote).
+Inactive or orphan repos (no GitHub remote), plus loose scratch material.
 
 | Repo | Local Path |
 |------|------------|
@@ -128,7 +133,10 @@ Inactive or orphan repos (no GitHub remote).
 | genetic | `archive/genetic` |
 | radio-show | `archive/radio-show` |
 | subcontrol | `archive/subcontrol` |
+| experimental | `archive/experimental` |
+| scripts | `archive/scripts` |
+| torch-of-knowledge | `archive/torch-of-knowledge` |
 
 ---
 
-*Last updated: 2026-03-28*
+*Last updated: 2026-08-01*
