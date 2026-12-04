@@ -19,7 +19,7 @@ All repos live under `~/code/<category>/<repo-name>/`.
 | openclaude | Claude Code fork with OpenAI-compatible / multi-LLM provider shim (no remote) | `ai-ml/openclaude` |
 | [poker-ai](https://github.com/marcoloco23/poker-ai) | Superhuman 6-player no-limit poker AI based on Pluribus (CFR + real-time search) | `ai-ml/poker-ai` |
 | [super-team](https://github.com/marcoloco23/super-team) | Basketball analytics framework | `ai-ml/super-team` |
-| [superai](https://github.com/marcoloco23/superai) | Predicts superconducting critical temperature using graph neural networks | `ai-ml/superai` |
+| [superai](https://github.com/marcoloco23/superai) | 2021 MEGNet Tc predictor — superseded by [rtsc](https://github.com/marcoloco23/rtsc) | `ai-ml/superai` |
 | [ted](https://github.com/marcoloco23/ted) | Conversational AI companion with persistent memory and personality | `ai-ml/ted` |
 | [tip-ai](https://github.com/marcoloco23/tip-ai) | Football score prediction using XGBoost, LightGBM & CatBoost with Optuna | `ai-ml/tip-ai` |
 
@@ -45,6 +45,7 @@ All repos live under `~/code/<category>/<repo-name>/`.
 |------|-------------|------------|
 | [quantum](https://github.com/marcoloco23/quantum) | Quantum matter simulation — emergent time, Ising, and SYK models | `physics/quantum` |
 | [phasecraft](https://github.com/marcoloco23/phasecraft) | Physics-constrained AI surrogate engine for quantum materials research | `physics/phasecraft` |
+| [rtsc](https://github.com/marcoloco23/rtsc) | Verify-don't-predict pipeline toward room-temperature superconductors: leak-free Tc benchmark, MLIP → Eliashberg funnel | `physics/rtsc` |
 | [unification](https://github.com/marcoloco23/unification) | Unified theory: quantum-geometric duality between QM and GR | `physics/unification` |
 | [rk4-klein-gordon-solver](https://github.com/marcoloco23/rk4-klein-gordon-solver) | RK4 solver for 1+1D Klein-Gordon equation in Python | `physics/rk4-klein-gordon-solver` |
 | [dimtensor](https://github.com/marcoloco23/dimtensor) | Unit-aware tensors for physics and scientific machine learning | `physics/dimtensor` |
